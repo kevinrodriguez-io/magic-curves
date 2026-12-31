@@ -24,4 +24,4 @@ Please follow the Rust community's standard practices for coding style and docum
 We appreciate your contributions and efforts to improve Magic Curves!
 
 Thank you,
-Kevin Rodriguez
+Stackoverthought

@@ -2,7 +2,7 @@
 name = "magic-curves"
 version = "1.0.0"
 edition = "2021"
-authors = ["Kevin Rodriguez <_@kevinrodriguez.io>"]
+authors = ["Stackoverthought"]
 description = "A Rust library to deal with bonding curves."
 license = "MIT"
 repository = "https://github.com/kevinrodriguez-io/magic-curves"
