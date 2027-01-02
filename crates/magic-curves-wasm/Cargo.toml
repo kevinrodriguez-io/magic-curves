@@ -1,7 +1,7 @@
 [package]
 name = "magic-curves-wasm"
 version = "0.1.0"
-authors = ["Kevin Rodriguez <_@kevinrodriguez.io>"]
+authors = ["Stackoverthought"]
 edition = "2018"
 description = "WebAssembly bindings for the magic-curves library."
 license = "MIT"
